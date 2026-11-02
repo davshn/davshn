@@ -27,6 +27,8 @@ I use an **AI-assisted spec-driven development (SDD)** workflow with **Claude, C
 work and in personal projects. It lets me deliver **2-3x faster** while keeping **90% test coverage**.
 
 - Specs and architecture first, then implementation
+- **Organic Driven Development (ODD):** explore the existing code first, size each task, keep small changes
+  inline and track larger ones in a living spec with verbatim requirements, test-first and reviewable commits
 - Security by design: PCI DSS, OWASP Mobile, secure storage, token rotation
 - Clean Architecture, SOLID and TDD for code that stays maintainable
 
@@ -46,4 +48,7 @@ work and in personal projects. It lets me deliver **2-3x faster** while keeping 
 - **[CyberQuest](https://cyber-quest-landing.vercel.app/)**: gamified cybersecurity training platform
   for companies, with a React Native app, web dashboard, AI-generated feedback and passwordless OTP auth.
   Built solo as architect and developer.
+- **[Narsil](https://github.com/davshn/narsil-pet)** (open source, GPL v3): a Claude Code mod. A chibi sea serpent
+  above the prompt that shows what Claude is doing, alerts you by voice, a floating window and phone push
+  notifications (PWA), and tracks context and usage limits.
 - **Foundry VTT:** modules and a custom game system published on the official marketplace.

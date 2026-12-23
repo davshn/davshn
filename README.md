@@ -1,5 +1,7 @@
 # David Figueroa
 
+[![committers.top badge](https://user-badge.committers.top/colombia_private/USERNAME.svg)](https://user-badge.committers.top/colombia_private/davshn)
+
 **Senior Developer** · Mobile · Fintech & Secure Payments · Fullstack
 
 8+ years building production mobile and web applications. I currently work on the mobile payment
